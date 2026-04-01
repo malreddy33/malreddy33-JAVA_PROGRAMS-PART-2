@@ -14,9 +14,7 @@ public class merge_sort {
             for(int j=mid+1;j<=high;j++){
                 int right=arr[j];
 
-
-            }/
-
+            }}
         }
 
     }
