@@ -7,11 +7,6 @@ public class addition_using_Lambda {
         A obj=(a,b)->System.out.println(a+b);
         obj.sum(10,20);
 
-         
-
-
-
+        
     }
-
-
 } 
